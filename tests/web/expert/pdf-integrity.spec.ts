@@ -9,7 +9,7 @@ const documents = [
 ] as const;
 
 // Prüft die Erreichbarkeit, Dateinamen, grundlegende PDF-Struktur und angezeigte Größe der drei Dokumente.
-test('EXP-005 PDF document integrity @master @regression @expert', async ({ homePage, documentsPage }, testInfo) => {
+test('EXP-005 PDF document integrity @master @regression @expert @web', async ({ homePage, documentsPage }, testInfo) => {
   // Öffnet die Dokumentenübersicht über einen Schnelllink und prüft ihre Überschrift.
   await test.step('1) Open Dokumente from the homepage quick links', async () => {
     await homePage.open(Helper.getWebsiteUrl());

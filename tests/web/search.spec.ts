@@ -11,7 +11,7 @@ test.beforeEach(async ({ homePage }) => {
 });
 
 // Prüft, ob ein bekannter Suchbegriff mindestens einen sichtbaren passenden Treffer liefert.
-test('GVL search returns relevant results for a known query @master @regression', async ({ homePage, searchResultsPage }) => {
+test('GVL search returns relevant results for a known query @master @regression @web', async ({ homePage, searchResultsPage }) => {
   // Liest den erforderlichen Suchbegriff aus der Konfiguration.
   const { validSearch } = Helper.getSearchDetails();
   if (!validSearch?.trim()) {
@@ -34,7 +34,7 @@ test('GVL search returns relevant results for a known query @master @regression'
 });
 
 // Prüft, ob eine erfolglose Suche einen Hinweis und keine Ergebnislinks anzeigt.
-test('GVL search displays an empty state for a nonexistent query @master @regression', async ({ homePage, searchResultsPage }) => {
+test('GVL search displays an empty state for a nonexistent query @master @regression @web', async ({ homePage, searchResultsPage }) => {
   // Liest den erforderlichen Suchbegriff ohne erwartete Treffer aus der Konfiguration.
   const { invalidSearch } = Helper.getSearchDetails();
   if (!invalidSearch?.trim()) {

@@ -2,7 +2,7 @@ import { test, expect } from '../../fixtures/pageFixtures';
 import { Helper } from '../../utils/helper';
 
 // Prüft den Weg von der GVL-Startseite über den Künstler*innenbereich, die Suche und die FAQ zurück zur Startseite.
-test('GVL end-to-end website navigation @master @regression @end-to-end', async ({
+test('GVL end-to-end website navigation @master @regression @end-to-end @web', async ({
   page,
   homePage,
   searchResultsPage,

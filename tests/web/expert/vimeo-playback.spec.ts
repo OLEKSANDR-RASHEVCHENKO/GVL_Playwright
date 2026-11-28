@@ -2,7 +2,7 @@ import { test, expect } from '../../../fixtures/pageFixtures';
 import { Helper } from '../../../utils/helper';
 
 // Prüft die Vimeo-Einwilligung, die tatsächliche Wiedergabe und die verfügbaren Bedienelemente des Players.
-test('EXP-001 Vimeo consent and playback @master @regression @expert', async ({
+test('EXP-001 Vimeo consent and playback @master @regression @expert @web', async ({
   page, homePage, artistVideoPage,
 }, testInfo) => {
   const homeUrl = Helper.getWebsiteUrl();

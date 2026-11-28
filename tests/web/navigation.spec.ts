@@ -2,7 +2,7 @@ import { test, expect } from '../../fixtures/pageFixtures';
 import { Helper } from '../../utils/helper';
 
 // Prüft die Navigation zu den Bereichen für Künstler*innen und Hersteller*innen.
-test('GVL main navigation opens the artists and producers sections @master @regression', async ({ page, homePage }) => {
+test('GVL main navigation opens the artists and producers sections @master @regression @web', async ({ page, homePage }) => {
   const homepageUrl = Helper.getWebsiteUrl();
 
   // Öffnet die Startseite, lehnt optionale Cookies ab und prüft die Hauptnavigation.

@@ -2,7 +2,7 @@ import { test, expect } from '../../fixtures/pageFixtures';
 import { Helper } from '../../utils/helper';
 
 // Prüft, ob die GVL-Startseite erreichbar ist und ihre wichtigsten Elemente sichtbar sind.
-test('GVL homepage displays its main elements @master @sanity', async ({ page, homePage }) => {
+test('GVL homepage displays its main elements @master @sanity @web', async ({ page, homePage }) => {
   const homepageUrl = Helper.getWebsiteUrl();
 
   // Prüft beim Laden der Startseite den HTTP-Erfolg, die URL und den Seitentitel.
