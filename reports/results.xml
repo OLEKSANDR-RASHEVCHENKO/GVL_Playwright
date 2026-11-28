@@ -1,0 +1,42 @@
+<testsuites id="" name="" tests="7" failures="0" skipped="7" errors="0" time="0.25223299999999993">
+<testsuite name="web\e2e-navigation.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="GVL end-to-end website navigation @master @regression @end-to-end" classname="web\e2e-navigation.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="web\expert\pdf-integrity.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="EXP-005 PDF document integrity @master @regression @expert" classname="web\expert\pdf-integrity.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="web\expert\vimeo-playback.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="EXP-001 Vimeo consent and playback @master @regression @expert" classname="web\expert\vimeo-playback.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="web\homepage.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="GVL homepage displays its main elements @master @sanity" classname="web\homepage.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="web\navigation.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="GVL main navigation opens the artists and producers sections @master @regression" classname="web\navigation.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="web\search.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="GVL search returns relevant results for a known query @master @regression" classname="web\search.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="GVL search displays an empty state for a nonexistent query @master @regression" classname="web\search.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>

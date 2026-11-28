@@ -1,0 +1,22 @@
+import * as fs from 'node:fs';
+import { parse } from 'csv-parse/sync';
+import * as XLSX from 'xlsx';
+
+export class DataProvider {
+  static readJson(filePath: string) {
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  }
+
+  static readCsv(filePath: string) {
+    return parse(fs.readFileSync(filePath), {
+      columns: true,
+      skip_empty_lines: true,
+    });
+  }
+
+  static readExcel(filePath: string) {
+    const workbook = XLSX.readFile(filePath);
+    const worksheet = workbook.Sheets[workbook.SheetNames[0]];
+    return XLSX.utils.sheet_to_json(worksheet, { header: 1 });
+  }
+}
