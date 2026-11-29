@@ -1,42 +1,275 @@
-<testsuites id="" name="" tests="7" failures="0" skipped="7" errors="0" time="0.25223299999999993">
-<testsuite name="web\e2e-navigation.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="GVL end-to-end website navigation @master @regression @end-to-end" classname="web\e2e-navigation.spec.ts">
-<skipped>
-</skipped>
+<testsuites id="" name="" tests="7" failures="1" skipped="0" errors="6" time="27.653817">
+<testsuite name="web\e2e-navigation.spec.ts" timestamp="2026-11-28T17:39:10.325Z" hostname="chromium" tests="1" failures="0" skipped="0" time="22.212" errors="1">
+<testcase name="GVL end-to-end website navigation @master @regression @end-to-end @web" classname="web\e2e-navigation.spec.ts" time="22.212">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-e2e-navigation-GVL-end-b54c2-r-regression-end-to-end-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-e2e-navigation-GVL-end-b54c2-r-regression-end-to-end-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="locator.click: Target page, context or browser has been closed" type="Error">
+<![CDATA[  [chromium] › web\e2e-navigation.spec.ts:5:1 › GVL end-to-end website navigation @master @regression @end-to-end @web › 1) Open and verify the GVL homepage 
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByRole('dialog').getByRole('button', { name: 'Nicht unbedingt erforderliche ablehnen', exact: true })
+
+
+       at ..\pages\HomePage.ts:44
+
+      42 |
+      43 |   async rejectOptionalCookies(): Promise<void> {
+    > 44 |     await this.rejectCookiesButton.click();
+         |                                    ^
+      45 |     await this.rejectCookiesButton.waitFor({ state: 'hidden' });
+      46 |   }
+      47 |
+        at HomePage.rejectOptionalCookies (C:\Playwright_Opencart_Ai\pages\HomePage.ts:44:36)
+        at C:\Playwright_Opencart_Ai\tests\web\e2e-navigation.spec.ts:31:20
+        at C:\Playwright_Opencart_Ai\tests\web\e2e-navigation.spec.ts:28:3
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-e2e-navigation-GVL-end-b54c2-r-regression-end-to-end-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-e2e-navigation-GVL-end-b54c2-r-regression-end-to-end-web-chromium\error-context.md
+]]>
+</error>
 </testcase>
 </testsuite>
-<testsuite name="web\expert\pdf-integrity.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="EXP-005 PDF document integrity @master @regression @expert" classname="web\expert\pdf-integrity.spec.ts">
-<skipped>
-</skipped>
+<testsuite name="web\expert\pdf-integrity.spec.ts" timestamp="2026-11-28T17:39:10.325Z" hostname="chromium" tests="1" failures="0" skipped="0" time="20.954" errors="1">
+<testcase name="EXP-005 PDF document integrity @master @regression @expert @web" classname="web\expert\pdf-integrity.spec.ts" time="20.954">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-expert-pdf-integrity-E-e494f-aster-regression-expert-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-expert-pdf-integrity-E-e494f-aster-regression-expert-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: Target page, context or browser has been closed" type="Error">
+<![CDATA[  [chromium] › web\expert\pdf-integrity.spec.ts:12:1 › EXP-005 PDF document integrity @master @regression @expert @web › 1) Open Dokumente from the homepage quick links 
+
+    Error: page.goto: Target page, context or browser has been closed
+    Call log:
+      - navigating to "https://gvl.de/", waiting until "domcontentloaded"
+
+
+       at ..\pages\HomePage.ts:40
+
+      38 |
+      39 |   async open(url: string): Promise<Response | null> {
+    > 40 |     return this.page.goto(url, { waitUntil: 'domcontentloaded' });
+         |                      ^
+      41 |   }
+      42 |
+      43 |   async rejectOptionalCookies(): Promise<void> {
+        at HomePage.open (C:\Playwright_Opencart_Ai\pages\HomePage.ts:40:22)
+        at C:\Playwright_Opencart_Ai\tests\web\expert\pdf-integrity.spec.ts:15:20
+        at C:\Playwright_Opencart_Ai\tests\web\expert\pdf-integrity.spec.ts:14:3
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-expert-pdf-integrity-E-e494f-aster-regression-expert-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-expert-pdf-integrity-E-e494f-aster-regression-expert-web-chromium\error-context.md
+]]>
+</error>
 </testcase>
 </testsuite>
-<testsuite name="web\expert\vimeo-playback.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="EXP-001 Vimeo consent and playback @master @regression @expert" classname="web\expert\vimeo-playback.spec.ts">
-<skipped>
-</skipped>
+<testsuite name="web\expert\vimeo-playback.spec.ts" timestamp="2026-11-28T17:39:10.325Z" hostname="chromium" tests="1" failures="0" skipped="0" time="20.866" errors="1">
+<testcase name="EXP-001 Vimeo consent and playback @master @regression @expert @web" classname="web\expert\vimeo-playback.spec.ts" time="20.866">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-expert-vimeo-playback--9596b-aster-regression-expert-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-expert-vimeo-playback--9596b-aster-regression-expert-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="locator.click: Target page, context or browser has been closed" type="Error">
+<![CDATA[  [chromium] › web\expert\vimeo-playback.spec.ts:5:1 › EXP-001 Vimeo consent and playback @master @regression @expert @web › 1) Open the artists page through the homepage audience link 
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByRole('dialog').getByRole('button', { name: 'Nicht unbedingt erforderliche ablehnen', exact: true })
+
+
+       at ..\pages\HomePage.ts:44
+
+      42 |
+      43 |   async rejectOptionalCookies(): Promise<void> {
+    > 44 |     await this.rejectCookiesButton.click();
+         |                                    ^
+      45 |     await this.rejectCookiesButton.waitFor({ state: 'hidden' });
+      46 |   }
+      47 |
+        at HomePage.rejectOptionalCookies (C:\Playwright_Opencart_Ai\pages\HomePage.ts:44:36)
+        at C:\Playwright_Opencart_Ai\tests\web\expert\vimeo-playback.spec.ts:13:20
+        at C:\Playwright_Opencart_Ai\tests\web\expert\vimeo-playback.spec.ts:11:3
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-expert-vimeo-playback--9596b-aster-regression-expert-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-expert-vimeo-playback--9596b-aster-regression-expert-web-chromium\error-context.md
+]]>
+</error>
 </testcase>
 </testsuite>
-<testsuite name="web\homepage.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="GVL homepage displays its main elements @master @sanity" classname="web\homepage.spec.ts">
-<skipped>
-</skipped>
+<testsuite name="web\homepage.spec.ts" timestamp="2026-11-28T17:39:10.325Z" hostname="chromium" tests="1" failures="1" skipped="0" time="20.66" errors="0">
+<testcase name="GVL homepage displays its main elements @master @sanity @web" classname="web\homepage.spec.ts" time="20.66">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-homepage-GVL-homepage--1c62d--elements-master-sanity-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-homepage-GVL-homepage--1c62d--elements-master-sanity-web-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
+<![CDATA[  [chromium] › web\homepage.spec.ts:5:1 › GVL homepage displays its main elements @master @sanity @web › 1) Open the GVL homepage 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected: "https://gvl.de/"
+    Error: Target page, context or browser has been closed
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+      - Target page, context or browser has been closed
+
+
+      10 |     const response = await homePage.open(homepageUrl);
+      11 |     expect(response?.ok(), 'The homepage request should succeed').toBe(true);
+    > 12 |     await expect(page).toHaveURL(homepageUrl);
+         |                        ^
+      13 |     await expect(page).toHaveTitle(/^GVL \| Verwertungsgesellschaft/);
+      14 |   });
+      15 |
+        at C:\Playwright_Opencart_Ai\tests\web\homepage.spec.ts:12:24
+        at C:\Playwright_Opencart_Ai\tests\web\homepage.spec.ts:9:3
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-homepage-GVL-homepage--1c62d--elements-master-sanity-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-homepage-GVL-homepage--1c62d--elements-master-sanity-web-chromium\error-context.md
+]]>
+</failure>
 </testcase>
 </testsuite>
-<testsuite name="web\navigation.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
-<testcase name="GVL main navigation opens the artists and producers sections @master @regression" classname="web\navigation.spec.ts">
-<skipped>
-</skipped>
+<testsuite name="web\navigation.spec.ts" timestamp="2026-11-28T17:39:10.325Z" hostname="chromium" tests="1" failures="0" skipped="0" time="19.485" errors="1">
+<testcase name="GVL main navigation opens the artists and producers sections @master @regression @web" classname="web\navigation.spec.ts" time="19.485">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-navigation-GVL-main-na-bce7d-tions-master-regression-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-navigation-GVL-main-na-bce7d-tions-master-regression-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="locator.click: Target page, context or browser has been closed" type="Error">
+<![CDATA[  [chromium] › web\navigation.spec.ts:5:1 › GVL main navigation opens the artists and producers sections @master @regression @web › 1) Open the homepage and locate the main navigation 
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByRole('dialog').getByRole('button', { name: 'Nicht unbedingt erforderliche ablehnen', exact: true })
+
+
+       at ..\pages\HomePage.ts:44
+
+      42 |
+      43 |   async rejectOptionalCookies(): Promise<void> {
+    > 44 |     await this.rejectCookiesButton.click();
+         |                                    ^
+      45 |     await this.rejectCookiesButton.waitFor({ state: 'hidden' });
+      46 |   }
+      47 |
+        at HomePage.rejectOptionalCookies (C:\Playwright_Opencart_Ai\pages\HomePage.ts:44:36)
+        at C:\Playwright_Opencart_Ai\tests\web\navigation.spec.ts:11:20
+        at C:\Playwright_Opencart_Ai\tests\web\navigation.spec.ts:9:3
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-navigation-GVL-main-na-bce7d-tions-master-regression-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-navigation-GVL-main-na-bce7d-tions-master-regression-web-chromium\error-context.md
+]]>
+</error>
 </testcase>
 </testsuite>
-<testsuite name="web\search.spec.ts" timestamp="2026-11-28T17:07:12.199Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
-<testcase name="GVL search returns relevant results for a known query @master @regression" classname="web\search.spec.ts">
-<skipped>
-</skipped>
+<testsuite name="web\search.spec.ts" timestamp="2026-11-28T17:39:10.325Z" hostname="chromium" tests="2" failures="0" skipped="0" time="41.28" errors="2">
+<testcase name="GVL search returns relevant results for a known query @master @regression @web" classname="web\search.spec.ts" time="19.882">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-search-GVL-search-retu-5112b-query-master-regression-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-search-GVL-search-retu-5112b-query-master-regression-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="locator.click: Target page, context or browser has been closed" type="Error">
+<![CDATA[  [chromium] › web\search.spec.ts:14:1 › GVL search returns relevant results for a known query @master @regression @web 
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByRole('dialog').getByRole('button', { name: 'Nicht unbedingt erforderliche ablehnen', exact: true })
+
+
+       at ..\pages\HomePage.ts:44
+
+      42 |
+      43 |   async rejectOptionalCookies(): Promise<void> {
+    > 44 |     await this.rejectCookiesButton.click();
+         |                                    ^
+      45 |     await this.rejectCookiesButton.waitFor({ state: 'hidden' });
+      46 |   }
+      47 |
+        at HomePage.rejectOptionalCookies (C:\Playwright_Opencart_Ai\pages\HomePage.ts:44:36)
+        at C:\Playwright_Opencart_Ai\tests\web\search.spec.ts:8:20
+        at C:\Playwright_Opencart_Ai\tests\web\search.spec.ts:6:3
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-search-GVL-search-retu-5112b-query-master-regression-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-search-GVL-search-retu-5112b-query-master-regression-web-chromium\error-context.md
+]]>
+</error>
 </testcase>
-<testcase name="GVL search displays an empty state for a nonexistent query @master @regression" classname="web\search.spec.ts">
-<skipped>
-</skipped>
+<testcase name="GVL search displays an empty state for a nonexistent query @master @regression @web" classname="web\search.spec.ts" time="21.398">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\web-search-GVL-search-disp-d090f-query-master-regression-web-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\web-search-GVL-search-disp-d090f-query-master-regression-web-chromium\error-context.md]]
+]]>
+</system-out>
+<error message="locator.click: Target page, context or browser has been closed" type="Error">
+<![CDATA[  [chromium] › web\search.spec.ts:37:1 › GVL search displays an empty state for a nonexistent query @master @regression @web 
+
+    Error: locator.click: Target page, context or browser has been closed
+    Call log:
+      - waiting for getByRole('dialog').getByRole('button', { name: 'Nicht unbedingt erforderliche ablehnen', exact: true })
+
+
+       at ..\pages\HomePage.ts:44
+
+      42 |
+      43 |   async rejectOptionalCookies(): Promise<void> {
+    > 44 |     await this.rejectCookiesButton.click();
+         |                                    ^
+      45 |     await this.rejectCookiesButton.waitFor({ state: 'hidden' });
+      46 |   }
+      47 |
+        at HomePage.rejectOptionalCookies (C:\Playwright_Opencart_Ai\pages\HomePage.ts:44:36)
+        at C:\Playwright_Opencart_Ai\tests\web\search.spec.ts:8:20
+        at C:\Playwright_Opencart_Ai\tests\web\search.spec.ts:6:3
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\web-search-GVL-search-disp-d090f-query-master-regression-web-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\web-search-GVL-search-disp-d090f-query-master-regression-web-chromium\error-context.md
+]]>
+</error>
 </testcase>
 </testsuite>
 </testsuites>
